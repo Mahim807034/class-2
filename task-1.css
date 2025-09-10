@@ -1,0 +1,16 @@
+body{
+    background-color: lightblue;
+}
+h1{
+    color:blue;
+    text-align: center;
+    font-size: 40px;
+}
+p{
+    color: red;
+    font-size: 30px;
+    border: 2px solid yellow;
+    margin: 2px;
+    padding: 10px;
+    background-color: lightgreen;
+}
